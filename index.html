@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LifeGuard AI</title>
+
+  <link rel="stylesheet" href="style.css"/>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        LifeGuard AI
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#alerts">Alerts</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button id="darkModeBtn">
+        Dark Mode
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+
+    <div class="hero-text">
+      <h1>
+        Predict. Prevent. Protect.
+      </h1>
+
+      <p>
+        AI-powered emergency prevention platform that monitors wearable devices,
+        detects health risks early, and sends emergency alerts instantly.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#features">
+  <button class="primary-btn">
+    Get Started
+  </button>
+</a>
+
+       <a href="#about">
+  <button class="secondary-btn">
+    Learn More
+  </button>
+</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+
+      <div class="card">
+        <h3>Heart Rate</h3>
+        <p>76 BPM</p>
+      </div>
+
+      <div class="card">
+        <h3>Oxygen</h3>
+        <p>98%</p>
+      </div>
+
+      <div class="card">
+        <h3>Hydration</h3>
+        <p>Good</p>
+      </div>
+
+      <div class="card">
+        <h3>Risk Score</h3>
+        <p>Low</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Features -->
+  <section class="features" id="features">
+
+    <h2>Platform Features</h2>
+
+    <div class="feature-container">
+
+      <div class="feature-card">
+        <h3>Real-time Monitoring</h3>
+        <p>Track vital signs continuously.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Early Detection</h3>
+        <p>Identify warning signs before emergencies happen.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Fall Detection</h3>
+        <p>Detect sudden falls and injuries instantly.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Emergency Alerts</h3>
+        <p>Instant notifications to caregivers and hospitals.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>AI Risk Analysis</h3>
+        <p>Analyze health patterns intelligently.</p>
+      </div>
+
+      <div class="feature-card">
+        <h3>Medical Records</h3>
+        <p>Integrate wearable and hospital data together.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Dashboard -->
+  <section class="dashboard" id="dashboard">
+
+    <h2>Health Dashboard</h2>
+
+    <div class="dashboard-grid">
+
+      <div class="dashboard-card">
+        <h3>Heart Rate Graph</h3>
+
+        <canvas id="healthChart"></canvas>
+      </div>
+
+      <div class="dashboard-card">
+        <h3>Live Patient Status</h3>
+
+        <ul>
+          <li>Heart Rate: Stable</li>
+          <li>Oxygen Level: Normal</li>
+          <li>Fall Detection: No Falls</li>
+          <li>Hydration: Good</li>
+        </ul>
+      </div>
+    <div class="dashboard-card">
+  <h3>Emergency Status</h3>
+  <p class="safe-status">Stable</p>
+</div>
+
+<div class="dashboard-card">
+  <h3>Connected Devices</h3>
+  <p>3 Wearables Active</p>
+</div>
+
+<div class="dashboard-card">
+  <h3>AI Risk Analysis</h3>
+
+  <div class="risk-bar">
+    <div class="risk-fill"></div>
+  </div>
+
+  <p>Low Risk</p>
+</div>
+    </div>
+
+  </section>
+
+  <!-- Alerts -->
+  <section class="alerts" id="alerts">
+
+    <h2>Emergency Alerts</h2>
+
+    <div class="alert-box critical">
+      Critical Alert:
+      Abnormal heart rhythm detected.
+    </div>
+
+    <div class="alert-box warning">
+      Warning:
+      Patient hydration level decreasing.
+    </div>
+
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+
+    <h2>About LifeGuard AI</h2>
+
+    <p>
+      Our mission is to reduce preventable medical emergencies using intelligent
+      monitoring, AI prediction systems, and faster emergency response.
+    </p>
+
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+
+    <h2>Testimonials</h2>
+
+    <div class="testimonial-container">
+
+      <div class="testimonial-card">
+        “LifeGuard AI helped detect my father's cardiac risk early.”
+      </div>
+
+      <div class="testimonial-card">
+        “Amazing platform for caregivers and hospitals.”
+      </div>
+
+      <div class="testimonial-card">
+        “Real-time monitoring gives us peace of mind.”
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-box">
+      <h3>How does LifeGuard AI work?</h3>
+      <p>
+        It collects wearable and medical data to detect abnormal patterns.
+      </p>
+    </div>
+
+    <div class="faq-box">
+      <h3>Who can use this platform?</h3>
+      <p>
+        Elderly patients, caregivers, hospitals, and healthcare providers.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+
+    <h2>Contact Us</h2>
+
+    <form>
+
+      <input type="text" placeholder="Your Name" required>
+
+      <input type="email" placeholder="Your Email" required>
+
+      <textarea placeholder="Your Message"></textarea>
+
+      <button type="submit">
+        Send Message
+      </button>
+
+    </form>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+
+    <p>
+      © 2026 LifeGuard AI | Emergency Prevention Platform
+    </p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
